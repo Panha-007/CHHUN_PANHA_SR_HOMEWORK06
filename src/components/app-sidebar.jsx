@@ -36,7 +36,7 @@ const data = {
   navMain: [
     {
       title: "Product",
-      url: "#",
+      url: "/product",
       icon: (
         <LayoutDashboard />
       ),
@@ -45,7 +45,7 @@ const data = {
     },
     {
       title: "Customers",
-      url: "#",
+      url: "/customer",
       icon: (
         <Users  />
       ),
@@ -53,7 +53,7 @@ const data = {
     },
     {
       title: "Categories",
-      url: "#",
+      url: "/category",
       icon: (
         <BookOpenIcon />
       ),

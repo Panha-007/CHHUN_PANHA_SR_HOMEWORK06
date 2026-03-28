@@ -11,6 +11,7 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
 } from "@/components/ui/sidebar"
+import Link from "next/link"
 export function NavMain({
   items
 }) {
@@ -28,11 +29,13 @@ export function NavMain({
             className="group/collapsible">
             <SidebarMenuItem>
               <CollapsibleTrigger asChild>
-                <SidebarMenuButton tooltip={item.title} className="hover:bg-blue-500 hover:text-white ">
-                  <div className="size-10 mt-7 text-blue-400 hover:text-white">
-                    {item.icon}
-                  </div>
-                  <span className="text-lg">{item.title}</span>
+                <SidebarMenuButton asChild tooltip={item.title} className={`hover:bg-blue-300 `}>
+                  <Link href={item.url}>
+                    <div className={`size-10 mt-7 `}>
+                      {item.icon}
+                    </div>
+                    <span className="text-lg">{item.title}</span>
+                  </Link>
                 </SidebarMenuButton>
               </CollapsibleTrigger>
             </SidebarMenuItem>
